@@ -211,16 +211,28 @@ Low-latency peer-to-peer HD video consultations built on **WebRTC** with custom 
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top" align="center">
+<td width="50%" valign="top">
 
 <h3>🐰 Bunny OS</h3>
 <img src="https://img.shields.io/badge/Systems-WebAssembly_OS-16a34a?style=flat-square"/>
 
-<p align="left">In-browser desktop OS simulator with full window management (dragging, resizing, z-index depth). Runs a client-side relational database via <b>sql.js</b> (WebAssembly SQLite), plus an interactive file-system terminal, process manager, and a retro games suite.</p>
+In-browser desktop OS simulator with full window management (dragging, resizing, z-index depth). Runs a client-side relational database via **sql.js** (WebAssembly SQLite), plus an interactive file-system terminal, process manager, and a retro games suite.
 
 <sub>`React 19` · `Tailwind v4` · `Zustand` · `Framer Motion` · `sql.js (Wasm)`</sub>
 
 <a href="https://github.com/keshavagr025/osbyfun"><img src="https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white"/></a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🧑‍💻 CodeTogether</h3>
+<img src="https://img.shields.io/badge/DevTools-Real--Time_CRDT_IDE-0891b2?style=flat-square"/>
+
+Real-time collaborative code editor with conflict-free **Yjs CRDT** syncing, live cursors, and built-in **WebRTC** video &amp; screen-share meetings. Runs untrusted code in isolated **Docker** sandboxes, scaled horizontally via **Redis** &amp; sticky **Nginx**.
+
+<sub>`React 19` · `Yjs CRDT` · `WebRTC` · `Redis` · `Docker`</sub>
+
+<a href="https://github.com/keshavagr025/code-collab"><img src="https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white"/></a>
 
 </td>
 </tr>
