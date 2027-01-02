@@ -232,6 +232,7 @@ Real-time collaborative code editor with conflict-free **Yjs CRDT** syncing, liv
 
 <sub>`React 19` · `Yjs CRDT` · `WebRTC` · `Redis` · `Docker`</sub>
 
+<a href="https://code-together-cyan.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-00C781?style=flat-square&logo=vercel&logoColor=white"/></a>
 <a href="https://github.com/keshavagr025/code-collab"><img src="https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white"/></a>
 
 </td>
